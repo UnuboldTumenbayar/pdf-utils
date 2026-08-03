@@ -1,0 +1,15 @@
+{
+  "name": "pdf-utils",
+  "version": "1.0.0",
+  "description": "Merge all PDFs in the pdfs folder into a single file",
+  "main": "merge.js",
+  "scripts": {
+    "merge": "node merge.js",
+    "start": "node merge.js"
+  },
+  "keywords": ["pdf", "merge"],
+  "license": "MIT",
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
